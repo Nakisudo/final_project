@@ -1,0 +1,5 @@
+# Fail the build on HIGH or CRITICAL findings.
+fail_on: HIGH
+# Rule IDs explicitly accepted by the team (documented exceptions).
+allowlist:
+  - PY-YAML   # safe_load enforced by review; tracked in ticket SEC-142
