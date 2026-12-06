@@ -1,8 +1,8 @@
 # SecAuto — Python Security Automation Toolkit
 
-[![SecAuto Pipeline](https://github.com/<your-username>/secauto/actions/workflows/secauto.yml/badge.svg)](https://github.com/<your-username>/secauto/actions/workflows/secauto.yml)
+[![SecAuto Pipeline](https://github.com/<Nakisudo>/secauto/actions/workflows/secauto.yml/badge.svg)](https://github.com/<your-username>/secauto/actions/workflows/secauto.yml)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
-![License](https://img.shields.io/badge/license-MIT-green)
+
 
 **SecAuto** is a Python command-line toolkit that automates security scanning across a codebase. It orchestrates multiple scanners — secret detection, AST-based insecure-code analysis, and dependency vulnerability scanning — normalizes their output into a single prioritized report, and enforces **policy-as-code** gates so insecure code fails the build before it reaches production.
 
